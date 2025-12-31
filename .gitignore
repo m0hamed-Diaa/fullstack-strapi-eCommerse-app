@@ -1,7 +1,6 @@
 ############################
 # OS X
 ############################
-
 .DS_Store
 .AppleDouble
 .LSOverride
@@ -11,18 +10,14 @@ Icon
 ._*
 .env
 
-
 ############################
 # Linux
 ############################
-
 *~
-
 
 ############################
 # Windows
 ############################
-
 Thumbs.db
 ehthumbs.db
 Desktop.ini
@@ -32,11 +27,50 @@ $RECYCLE.BIN/
 *.msm
 *.msp
 
+############################
+# Node.js
+############################
+node_modules/
+lib-cov
+lcov.info
+pids
+logs/
+results
+.node_history
+build/
+dist/
+.cache/
 
 ############################
-# Packages
+# Env / Config
 ############################
+.env
+.env.local
+.env.*.local
+.strapi-updater.json
+.strapi-cloud.json
+.tsbuildinfo
+.eslintcache
 
+############################
+# Logs and databases
+############################
+*.log
+*.sql
+*.sqlite
+*.sqlite3
+.tmp
+
+############################
+# IDEs
+############################
+.vscode/
+.idea/
+nbproject
+
+############################
+# Packages / Archives
+############################
 *.7z
 *.csv
 *.dat
@@ -61,72 +95,15 @@ $RECYCLE.BIN/
 *.out
 *.pid
 
-
-############################
-# Logs and databases
-############################
-
-.tmp
-*.log
-*.sql
-*.sqlite
-*.sqlite3
-
-
-############################
-# Misc.
-############################
-
-*#
-ssl
-.idea
-nbproject
-public/uploads/*
-!public/uploads/.gitkeep
-.tsbuildinfo
-.eslintcache
-
-############################
-# Node.js
-############################
-
-lib-cov
-lcov.info
-pids
-logs
-results
-node_modules
-.node_history
-
-############################
-# Package managers
-############################
-
-.yarn/*
-!.yarn/cache
-!.yarn/unplugged
-!.yarn/patches
-!.yarn/releases
-!.yarn/sdks
-!.yarn/versions
-.pnp.*
-yarn-error.log
-
 ############################
 # Tests
 ############################
-
 coverage
 
 ############################
-# Strapi
+# Misc
 ############################
-
-.env
-license.txt
-exports
-.strapi
-dist
-build
-.strapi-updater.json
-.strapi-cloud.json
+*#
+ssl
+public/uploads/*
+!public/uploads/.gitkeep
