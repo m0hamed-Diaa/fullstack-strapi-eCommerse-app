@@ -11,6 +11,10 @@
   },
   "pluginOptions": {},
   "attributes": {
+    "username": {
+      "type": "string",
+      "required": true
+    },
     "country": {
       "type": "string",
       "required": true

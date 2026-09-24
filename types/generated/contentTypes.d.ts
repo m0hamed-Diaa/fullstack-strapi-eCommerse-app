@@ -572,6 +572,7 @@ export interface ApiCustomerCustomer extends Struct.CollectionTypeSchema {
       'oneToOne',
       'plugin::users-permissions.user'
     >;
+    username: Schema.Attribute.String & Schema.Attribute.Required;
   };
 }
 
@@ -633,6 +634,12 @@ export interface ApiHeroSlideHeroSlide extends Struct.CollectionTypeSchema {
           localized: false;
         };
       }>;
+    discount: Schema.Attribute.Integer &
+      Schema.Attribute.SetPluginOptions<{
+        i18n: {
+          localized: false;
+        };
+      }>;
     image: Schema.Attribute.Media<'images' | 'files' | 'videos' | 'audios'> &
       Schema.Attribute.Required &
       Schema.Attribute.SetPluginOptions<{
@@ -644,7 +651,7 @@ export interface ApiHeroSlideHeroSlide extends Struct.CollectionTypeSchema {
       Schema.Attribute.Required &
       Schema.Attribute.SetPluginOptions<{
         i18n: {
-          localized: true;
+          localized: false;
         };
       }>;
     locale: Schema.Attribute.String;
@@ -652,6 +659,7 @@ export interface ApiHeroSlideHeroSlide extends Struct.CollectionTypeSchema {
       'oneToMany',
       'api::hero-slide.hero-slide'
     >;
+    product: Schema.Attribute.Relation<'oneToOne', 'api::product.product'>;
     publishedAt: Schema.Attribute.DateTime;
     subtitle: Schema.Attribute.Text &
       Schema.Attribute.SetPluginOptions<{

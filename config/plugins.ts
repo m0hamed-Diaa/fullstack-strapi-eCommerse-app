@@ -1,5 +1,4 @@
 module.exports = ({ env }) => ({
-    // ...
     upload: {
         config: {
             provider: 'cloudinary',
@@ -14,26 +13,21 @@ module.exports = ({ env }) => ({
             },
         },
     },
-    // ...
     email: {
         config: {
-            provider: "@strapi/provider-email-nodemailer",
-
+            provider: "nodemailer",
             providerOptions: {
                 host: env("SMTP_HOST"),
-                port: env.int("SMTP_PORT"),
-
-                secure: false,
-
+                port: env.int("SMTP_PORT", 587),
+                secure: env.bool("SMTP_SECURE", false),
                 auth: {
-                    user: env("SMTP_USER"),
-                    pass: env("SMTP_PASS"),
+                    user: env("SMTP_USERNAME"),
+                    pass: env("SMTP_PASSWORD"),
                 },
             },
-
             settings: {
-                defaultFrom: env("SMTP_USER"),
-                defaultReplyTo: env("SMTP_USER"),
+                defaultFrom: env("SMTP_FROM"),
+                defaultReplyTo: env("SMTP_REPLY_TO"),
             },
         },
     },

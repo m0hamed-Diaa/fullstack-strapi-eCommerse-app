@@ -5,4 +5,5 @@ export default ({ env }) => ({
     keys: env.array('APP_KEYS'),
   },
   url: env('PUBLIC_URL'),
+  // url: env('PUBLIC_URL', 'https://yourdomain.com'),
 });

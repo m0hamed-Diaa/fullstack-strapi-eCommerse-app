@@ -1,5 +1,5 @@
 {
-  "name": "e-commerse-app-backen",
+  "name": "Ecommerse-app-backend",
   "version": "0.1.0",
   "private": true,
   "description": "A Strapi application",
@@ -16,10 +16,12 @@
     "upgrade:dry": "npx @strapi/upgrade latest --dry"
   },
   "dependencies": {
+    "@strapi/admin": "5.32.0",
     "@strapi/plugin-cloud": "5.32.0",
     "@strapi/plugin-users-permissions": "5.32.0",
-    "@strapi/provider-email-nodemailer": "^5.48.1",
-    "@strapi/provider-upload-cloudinary": "^5.33.1",
+    "@strapi/provider-email-nodemailer": "5.32.0",
+    "@strapi/provider-upload-cloudinary": "5.32.0",
+    "@strapi/data-transfer": "5.32.0",
     "@strapi/strapi": "5.32.0",
     "better-sqlite3": "12.4.1",
     "fs-extra": "^10.0.0",
